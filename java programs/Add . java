@@ -1,0 +1,10 @@
+import java.io.*;
+class Add {
+       public static void main (String [] arg)
+       {
+              int a =12;
+              int b =12;
+              int c = a+b;
+              system . out.println("result:"+c)
+       }
+}

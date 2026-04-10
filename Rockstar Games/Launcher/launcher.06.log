@@ -1,0 +1,93 @@
+[2026-03-11 10:02:44.929] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-03-11 10:02:44.953] [DISPLAY] [Main ] [dx12] Retrieving D3D12 graphics info
+[2026-03-11 10:02:45.187] [DISPLAY] [Main ] [launcher] Opening log file.
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -steamAppId=271590 -steamLocation "D:\SteamLibrary\steamapps\common\Grand Theft Auto V"  @args.txt
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] P4 Version: 
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] RGL Branch: release_05
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] Version:    1.0.105.2733
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] Session ID: 22867001-8666-11b7-8568-3951931fcf64
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] Name Hash:  14B58621
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo] Parameters:
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     -skipPatcherCheck
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     -steamAppId=271590
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     -steamLocation
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startupinfo]     @args.txt
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startup] Initial Working Directory: D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:02:45.199] [DISPLAY] [Main ] [startup] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2026-03-11 10:02:45.204] [DISPLAY] [Main ] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-03-11 10:02:45.204] [DISPLAY] [Main ] [localisation] Language updated to: 0
+[2026-03-11 10:02:45.262] [DISPLAY] [Main ] [external] Creating Steam min mode launch
+[2026-03-11 10:02:45.264] [DISPLAY] [Main ] [external] Steam App Id: 271590
+[2026-03-11 10:02:45.264] [DISPLAY] [Main ] [external] Steam Location: D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:02:45.267] [DISPLAY] [Main ] [metadatamanager] Read external Steam metadata: gta5
+[2026-03-11 10:02:45.267] [DISPLAY] [Main ] [external] App: gta5
+[2026-03-11 10:02:45.287] [DISPLAY] [Main ] [external] Steam not detected as parent process
+[2026-03-11 10:02:45.287] [DISPLAY] [Main ] [environment] SetEnvironment: prod
+[2026-03-11 10:02:45.290] [DISPLAY] [Main ] [subsystem] Init phase 1
+[2026-03-11 10:02:45.291] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\RockstarService.exe
+[2026-03-11 10:02:45.293] [DISPLAY] [Main ] [svc] Service version: 1.0.105.2733 (1.0.105.2733)
+[2026-03-11 10:02:45.293] [DISPLAY] [Main ] [svc] Starting service (attempt 1 / 3)...
+[2026-03-11 10:02:45.303] [DISPLAY] [Main ] [titlestorage] Installed titles:
+[2026-03-11 10:02:45.303] [DISPLAY] [Main ] [titlestorage]  Title                             Progress               Version              Location                                                    
+[2026-03-11 10:02:45.322] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-03-11 10:02:45.332] [DISPLAY] [Main ] [subsystem] Initializing group 0...
+[2026-03-11 10:02:45.332] [DISPLAY] [Main ] [subsystem] Init phase 2
+[2026-03-11 10:02:45.332] [DISPLAY] [Main ] [subsystem] Starting systems...
+[2026-03-11 10:02:45.519] [DISPLAY] [Main ] [subsystem] Starting diag...
+[2026-03-11 10:02:45.519] [DISPLAY] [Main ] [fileutils] Checking local versions...
+[2026-03-11 10:02:45.519] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-03-11 10:02:45.521] [DISPLAY] [Main ] [fileutils] Checking RGL version...
+[2026-03-11 10:02:45.521] [DISPLAY] [Main ] [fileutils] Version: 2.4.0.146 | 1.0.105.2733 | FFP
+[2026-03-11 10:02:45.521] [DISPLAY] [Main ] [subsystem] Starting net...
+[2026-03-11 10:02:45.542] [DISPLAY] [Main ] [subsystem] Assigning pools...
+[2026-03-11 10:02:45.542] [DISPLAY] [Main ] [subsystem] Initializing engine...
+[2026-03-11 10:02:45.543] [DISPLAY] [Main ] [subsystem] Initializing group 1...
+[2026-03-11 10:02:45.561] [DISPLAY] [Workr] [selfupdate] Up-to-date.
+[2026-03-11 10:02:45.665] [DISPLAY] [bgsvc] [svc] Received response from service.
+[2026-03-11 10:02:45.801] [DISPLAY] [Main ] [systemtray] System tray: enabled
+[2026-03-11 10:02:45.808] [DISPLAY] [Main ] [launcher] Passed check: majorVersion(10.0.26200) >= 10
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [launcher] Steam is not initialized
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] ************************************************************************
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] * Setting error condition
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] * Category:  1   (ERROR_CATEGORY_LAUNCHER)
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] * Code:      113 (LAUNCHER_ERR_STEAM_FAILED)
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] * Extra:     
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] * Localised: Steam failed to initialize. Please verify that the Steam Client is running and try again.
+[2026-03-11 10:02:45.808] [ ERROR ] [Main ] [error] ************************************************************************
+[2026-03-11 10:02:45.823] [ ERROR ] [Main ] [launcher] Displaying error message: Steam failed to initialize. Please verify that the Steam Client is running and try again.
+[2026-03-11 10:02:48.897] [DISPLAY] [Main ] [launcher] Shutdown requested! Forced: true
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] StartShutdown - Now in progress
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_REQUESTED -> SHUTDOWN_MAIN_WINDOW
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_MAIN_WINDOW -> SHUTDOWN_STARTUP_WINDOW
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_STARTUP_WINDOW -> SHUTDOWN_NOTIFICATION_MANAGER
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_NOTIFICATION_MANAGER -> SHUTDOWN_GAME_LAUNCHER
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_GAME_LAUNCHER -> SHUTDOWN_WINDOW_CONTROLLER
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_WINDOW_CONTROLLER -> SHUTDOWN_STOP_WORKER_THREADS
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_STOP_WORKER_THREADS -> SHUTDOWN_TITLES
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_TITLES -> SHUTDOWN_DISK
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_DISK -> SHUTDOWN_BACKGROUND_SERVICE
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_BACKGROUND_SERVICE -> SHUTDOWN_TELEMETRY
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_TELEMETRY -> SHUTDOWN_CACHED_REQUEST_MANAGER
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_CACHED_REQUEST_MANAGER -> SHUTDOWN_SETTINGS_MANAGER
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_SETTINGS_MANAGER -> SHUTDOWN_SDK
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_SDK -> SHUTDOWN_PRESENCE
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_PRESENCE -> SHUTDOWN_SUBSYSTEMS
+[2026-03-11 10:02:48.914] [DISPLAY] [Main ] [launcher] SHUTDOWN_SUBSYSTEMS -> SHUTDOWN_IN_PROGRESS
+[2026-03-11 10:02:48.918] [DISPLAY] [Main ] [launcher] Telemetry flushed
+[2026-03-11 10:02:48.918] [DISPLAY] [Main ] [launcher] Window destroyed
+[2026-03-11 10:02:48.918] [DISPLAY] [Main ] [launcher] SDK ready for shutdown
+[2026-03-11 10:02:48.918] [DISPLAY] [Main ] [launcher] Notifications cleared
+[2026-03-11 10:02:48.918] [DISPLAY] [Main ] [launcher] No games running
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Worker Threads shutdown
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Title state flushed
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Disk state flushed
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Cached Requests cleared
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Settings saved
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] Presence signed out
+[2026-03-11 10:02:48.931] [DISPLAY] [Main ] [launcher] All subsystems have shut down
+[2026-03-11 10:02:48.933] [DISPLAY] [Main ] [launcher] SHUTDOWN_IN_PROGRESS -> SHUTDOWN_COMPLETE
+[2026-03-11 10:02:48.933] [DISPLAY] [Main ] [app] Application quit requested (exit code: 1)
+[2026-03-11 10:02:48.933] [DISPLAY] [Main ] [launcher] SHUTDOWN_COMPLETE -> SHUTDOWN_EXITING
+[2026-03-11 10:02:48.973] [DISPLAY] [Main ] [svc] Stopping the background service.

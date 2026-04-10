@@ -1,0 +1,102 @@
+[2026-03-11 09:06:54.578] [ 17624] [6020] ===================================
+[2026-03-11 09:06:54.580] [ 17624] [6020] Browser process opened from pid: 17920
+[2026-03-11 09:06:54.581] [ 17624] [6020] Language: en
+[2026-03-11 09:06:54.583] [ 17624] [6020] Connecting to IPC channel: rgsc_ipc_4600_channel_0
+[2026-03-11 09:06:54.589] [ 17624] [6020] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam
+[2026-03-11 09:06:54.753] [ 17624] [6020] OnChannelConnected - rgsc_ipc_4600_channel_0 (remoteProcessId 17920)
+[2026-03-11 09:07:10.944] [ 27264] [32B4] ===================================
+[2026-03-11 09:07:10.949] [ 27264] [32B4] Browser process opened from pid: 26988
+[2026-03-11 09:07:10.951] [ 27264] [32B4] Language: en
+[2026-03-11 09:07:10.954] [ 27264] [32B4] Connecting to IPC channel: rgsc_ipc_696c_channel_0
+[2026-03-11 09:07:10.960] [ 27264] [32B4] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam
+[2026-03-11 09:47:31.404] [ 28164] [7B68] ===================================
+[2026-03-11 09:47:31.408] [ 28164] [7B68] Browser process opened from pid: 13764
+[2026-03-11 09:47:31.410] [ 28164] [7B68] Language: en
+[2026-03-11 09:47:31.413] [ 28164] [7B68] Connecting to IPC channel: rgsc_ipc_35c4_channel_0
+[2026-03-11 09:47:31.419] [ 28164] [7B68] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/PC
+[2026-03-11 09:47:31.669] [ 28164] [7B68] OnChannelConnected - rgsc_ipc_35c4_channel_0 (remoteProcessId 13764)
+[2026-03-11 09:47:34.734] [ 28164] [7B68] Renderer[1][10756] IPC Channel Response: 10756 -> rgsc_ipc_35c4_channel_1
+[2026-03-11 09:47:34.736] [ 28164] [7B68] Renderer[1][10756] Connecting to IPC channel: rgsc_ipc_35c4_channel_1
+[2026-03-11 09:47:34.760] [ 28164] [7B68] Renderer[1][10756] OnChannelConnected - rgsc_ipc_35c4_channel_1 (remoteProcessId 13764)
+[2026-03-11 09:47:38.338] [ 28164] [7B68] Renderer[2][30656] IPC Channel Response: 30656 -> rgsc_ipc_35c4_channel_2
+[2026-03-11 09:47:38.342] [ 28164] [7B68] Renderer[2][30656] Connecting to IPC channel: rgsc_ipc_35c4_channel_2
+[2026-03-11 09:47:38.345] [ 28164] [7B68] Renderer[2][30656] OnChannelConnected - rgsc_ipc_35c4_channel_2 (remoteProcessId 13764)
+[2026-03-11 09:54:10.568] [ 28164] [7B68] Renderer[2][30656] IPC Channel Response: 30656 -> rgsc_ipc_35c4_channel_3
+[2026-03-11 09:54:10.572] [ 28164] [7B68] Renderer[2][30656] Connecting to IPC channel: rgsc_ipc_35c4_channel_3
+[2026-03-11 09:54:10.830] [ 28164] [7B68] Renderer[2][30656] OnChannelConnected - rgsc_ipc_35c4_channel_3 (remoteProcessId 13764)
+[2026-03-11 09:54:15.634] [ 28164] [7B68] OnChannelError() - rgsc_ipc_35c4_channel_0
+[2026-03-11 09:54:15.636] [ 28164] [7B68] Shutdown requested
+[2026-03-11 09:54:20.644] [ 28164] [7B68] Timed out waiting for windows to close on shutdown
+[2026-03-11 09:54:20.659] [ 28164] [7B68] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-03-11 09:54:24.204] [ 28164] [7B68] MainMessageLoopInternalPump - Shutdown
+[2026-03-11 09:54:58.094] [  2024] [42E0] ===================================
+[2026-03-11 09:54:58.102] [  2024] [42E0] Browser process opened from pid: 28220
+[2026-03-11 09:54:58.104] [  2024] [42E0] Language: en
+[2026-03-11 09:54:58.109] [  2024] [42E0] Connecting to IPC channel: rgsc_ipc_6e3c_channel_0
+[2026-03-11 09:54:58.116] [  2024] [42E0] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam
+[2026-03-11 10:01:18.979] [ 17288] [4398] ===================================
+[2026-03-11 10:01:18.983] [ 17288] [4398] Browser process opened from pid: 17360
+[2026-03-11 10:01:18.985] [ 17288] [4398] Language: en
+[2026-03-11 10:01:18.986] [ 17288] [4398] Connecting to IPC channel: rgsc_ipc_43d0_channel_0
+[2026-03-11 10:01:18.991] [ 17288] [4398] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/PC
+[2026-03-11 10:01:19.303] [ 17288] [4398] OnChannelConnected - rgsc_ipc_43d0_channel_0 (remoteProcessId 17360)
+[2026-03-11 10:01:21.832] [ 17288] [4398] Renderer[1][18628] IPC Channel Response: 18628 -> rgsc_ipc_43d0_channel_1
+[2026-03-11 10:01:21.834] [ 17288] [4398] Renderer[1][18628] Connecting to IPC channel: rgsc_ipc_43d0_channel_1
+[2026-03-11 10:01:21.859] [ 17288] [4398] Renderer[1][18628] OnChannelConnected - rgsc_ipc_43d0_channel_1 (remoteProcessId 17360)
+[2026-03-11 10:01:24.659] [ 17288] [4398] Renderer[2][19364] IPC Channel Response: 19364 -> rgsc_ipc_43d0_channel_2
+[2026-03-11 10:01:24.661] [ 17288] [4398] Renderer[2][19364] Connecting to IPC channel: rgsc_ipc_43d0_channel_2
+[2026-03-11 10:01:24.722] [ 17288] [4398] Renderer[2][19364] OnChannelConnected - rgsc_ipc_43d0_channel_2 (remoteProcessId 17360)
+[2026-03-11 10:01:33.238] [ 17288] [4398] OnChannelError() - rgsc_ipc_43d0_channel_0
+[2026-03-11 10:01:33.240] [ 17288] [4398] Shutdown requested
+[2026-03-11 10:01:38.245] [ 17288] [4398] Timed out waiting for windows to close on shutdown
+[2026-03-11 10:01:38.263] [ 17288] [4398] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-03-11 10:01:41.644] [ 17288] [4398] MainMessageLoopInternalPump - Shutdown
+[2026-03-11 10:04:30.230] [ 18244] [4734] ===================================
+[2026-03-11 10:04:30.233] [ 18244] [4734] Browser process opened from pid: 18484
+[2026-03-11 10:04:30.235] [ 18244] [4734] Language: en
+[2026-03-11 10:04:30.236] [ 18244] [4734] Connecting to IPC channel: rgsc_ipc_4834_channel_0
+[2026-03-11 10:04:30.239] [ 18244] [4734] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/PC
+[2026-03-11 10:04:30.399] [ 18244] [4734] OnChannelConnected - rgsc_ipc_4834_channel_0 (remoteProcessId 18484)
+[2026-03-11 10:04:32.798] [ 18244] [4734] Renderer[1][17696] IPC Channel Response: 17696 -> rgsc_ipc_4834_channel_1
+[2026-03-11 10:04:32.801] [ 18244] [4734] Renderer[1][17696] Connecting to IPC channel: rgsc_ipc_4834_channel_1
+[2026-03-11 10:04:32.829] [ 18244] [4734] Renderer[1][17696] OnChannelConnected - rgsc_ipc_4834_channel_1 (remoteProcessId 18484)
+[2026-03-11 10:04:35.402] [ 18244] [4734] Renderer[2][23276] IPC Channel Response: 23276 -> rgsc_ipc_4834_channel_2
+[2026-03-11 10:04:35.404] [ 18244] [4734] Renderer[2][23276] Connecting to IPC channel: rgsc_ipc_4834_channel_2
+[2026-03-11 10:04:35.474] [ 18244] [4734] Renderer[2][23276] OnChannelConnected - rgsc_ipc_4834_channel_2 (remoteProcessId 18484)
+[2026-03-11 10:11:02.257] [ 18244] [4734] OnChannelError() - rgsc_ipc_4834_channel_0
+[2026-03-11 10:11:02.260] [ 18244] [4734] Shutdown requested
+[2026-03-11 10:11:07.263] [ 18244] [4734] Timed out waiting for windows to close on shutdown
+[2026-03-11 10:11:07.278] [ 18244] [4734] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-03-11 10:11:10.629] [ 18244] [4734] MainMessageLoopInternalPump - Shutdown
+[2026-03-11 10:13:20.397] [ 19724] [4D10] ===================================
+[2026-03-11 10:13:20.399] [ 19724] [4D10] Browser process opened from pid: 17872
+[2026-03-11 10:13:20.401] [ 19724] [4D10] Language: en
+[2026-03-11 10:13:20.403] [ 19724] [4D10] Connecting to IPC channel: rgsc_ipc_45d0_channel_0
+[2026-03-11 10:13:20.405] [ 19724] [4D10] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/PC
+[2026-03-11 10:13:20.529] [ 19724] [4D10] OnChannelConnected - rgsc_ipc_45d0_channel_0 (remoteProcessId 17872)
+[2026-03-11 10:13:22.804] [ 19724] [4D10] Renderer[1][20020] IPC Channel Response: 20020 -> rgsc_ipc_45d0_channel_1
+[2026-03-11 10:13:22.807] [ 19724] [4D10] Renderer[1][20020] Connecting to IPC channel: rgsc_ipc_45d0_channel_1
+[2026-03-11 10:13:23.005] [ 19724] [4D10] Renderer[1][20020] OnChannelConnected - rgsc_ipc_45d0_channel_1 (remoteProcessId 17872)
+[2026-03-11 10:13:24.977] [ 19724] [4D10] Renderer[2][19956] IPC Channel Response: 19956 -> rgsc_ipc_45d0_channel_2
+[2026-03-11 10:13:24.979] [ 19724] [4D10] Renderer[2][19956] Connecting to IPC channel: rgsc_ipc_45d0_channel_2
+[2026-03-11 10:13:25.185] [ 19724] [4D10] Renderer[2][19956] OnChannelConnected - rgsc_ipc_45d0_channel_2 (remoteProcessId 17872)
+[2026-03-11 10:27:09.589] [ 19724] [4D10] OnChannelError() - rgsc_ipc_45d0_channel_0
+[2026-03-11 10:27:09.593] [ 19724] [4D10] Shutdown requested
+[2026-03-11 10:27:14.603] [ 19724] [4D10] Timed out waiting for windows to close on shutdown
+[2026-03-11 10:27:14.619] [ 19724] [4D10] MainMessageLoopInternalPump - Preparing to shutdown
+[2026-03-11 10:27:18.075] [ 19724] [4D10] MainMessageLoopInternalPump - Shutdown
+[2026-03-11 10:27:52.921] [  7596] [2B04] ===================================
+[2026-03-11 10:27:52.923] [  7596] [2B04] Browser process opened from pid: 7048
+[2026-03-11 10:27:52.926] [  7596] [2B04] Language: en
+[2026-03-11 10:27:52.933] [  7596] [2B04] Connecting to IPC channel: rgsc_ipc_1b88_channel_0
+[2026-03-11 10:27:52.939] [  7596] [2B04] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam
+[2026-03-11 10:28:28.248] [  9412] [6BE4] ===================================
+[2026-03-11 10:28:28.253] [  9412] [6BE4] Browser process opened from pid: 19488
+[2026-03-11 10:28:28.254] [  9412] [6BE4] Language: en
+[2026-03-11 10:28:28.259] [  9412] [6BE4] Connecting to IPC channel: rgsc_ipc_4c20_channel_0
+[2026-03-11 10:28:28.265] [  9412] [6BE4] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam
+[2026-03-11 10:31:22.643] [ 10596] [3370] ===================================
+[2026-03-11 10:31:22.648] [ 10596] [3370] Browser process opened from pid: 11480
+[2026-03-11 10:31:22.650] [ 10596] [3370] Language: en
+[2026-03-11 10:31:22.654] [ 10596] [3370] Connecting to IPC channel: rgsc_ipc_2cd8_channel_0
+[2026-03-11 10:31:22.659] [ 10596] [3370] Product version: RockstarGames/2.4.0.146/1.0.105.2733/launcher/Steam

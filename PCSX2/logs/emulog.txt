@@ -1,0 +1,146 @@
+[    0.3157] Loaded translation file for language en-US
+[    0.3193] PCSX2 v2.4.0
+[    0.3194] Savestate version: 0x9a540000
+[    0.3194] 
+[    0.3194] 
+[    0.3194] Host Machine Init:
+[    0.3195]   Operating System = Microsoft Windows 10+
+[    0.3195]   Available RAM    = 9770 MB (9.54 GB)
+[    0.3195]   Physical RAM     = 15610 MB (15.24 GB)
+[    0.3195] 
+[    0.3195]   Processor        = AMD Ryzen 5 7520U with
+[    0.3195]   Core Count       = 4 cores
+[    0.3195]   Thread Count     = 8 threads
+[    0.3195]   Cluster Count    = 1 clusters
+[    0.3254]   Power Profile    = 'Balanced'
+[    0.3255]   Power States (min/max)
+[    0.3255]     AC             = 5% / 100%
+[    0.3255]     Battery        = 5% / 100%
+[    0.3255] 
+[    0.3255] CPU Extensions Detected:
+[    0.3255]   AVX AVX2
+[    0.3255] 
+[    0.3255] Graphics Adapters Detected:
+[    0.3507]   GPU              = AMD Radeon(TM) Graphics
+[    0.3508]   Driver Version   = 32.0.11020.16
+[    0.3508] 
+[    0.3524]   GPU              = Microsoft Basic Render Driver
+[    0.3525]   Driver Version   = 10.0.26100.7309
+[    0.3525] 
+[    0.3550] SDLInputSource: Using Controller DB from resources.
+[    0.5903] SDLInputSource: 850 gamepad mappings are loaded.
+[    0.8071] Scanning C:\Users\KGCAS\Downloads\God Of War\God of War (USA) (recursively)
+[    1.0846] Surface refresh rate: 60 hz
+[    3.9041] Current version: v2.4.0
+[    3.9042] Latest version: v2.4.0
+[    3.9042] Last checked version: 
+[    3.9042] No update needed.
+[    3.9058] (AutoUpdaterDialog) All HTTP requests done.
+[   24.5230] isoFile open ok: C:\Users\KGCAS\Downloads\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto 5-3D.iso
+[   24.5234]   Image type  = CD
+[   24.5235]  * CDVD Disk Open: DVD, Single layer or unknown:
+[   24.5235]  * * Track 1: Data (Mode 1) (937856 sectors)
+[   24.5362] GameDB: Has not been initialized yet, initializing...
+[   24.6169] GameDB: 12827 games on record (loaded in 80.68ms)
+[   26.6983] isoFile open ok: C:\Users\KGCAS\Downloads\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto 5-3D.iso
+[   26.6983]   Image type  = CD
+[   26.6984]  * CDVD Disk Open: DVD, Single layer or unknown:
+[   26.6984]  * * Track 1: Data (Mode 1) (937856 sectors)
+[   26.7052] Loading BIOS...
+[   26.7109] BIOS Found: USA     v01.60(07/02/2002)  Console 20020207-164243
+[   26.7164] BIOS rom1 module not found, skipping...
+[   26.7165] BIOS rom2 module not found, skipping...
+[   26.7262] Opening CDVD...
+[   26.7275] isoFile open ok: C:\Users\KGCAS\Downloads\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto 5-3D.iso
+[   26.7276]   Image type  = CD
+[   26.7276]  * CDVD Disk Open: DVD, Single layer or unknown:
+[   26.7276]  * * Track 1: Data (Mode 1) (937856 sectors)
+[   26.7313] Disc changed to Naruto 5-3D.iso.
+[   26.7314]   Name: Naruto Shippuuden - Ultimate Ninja 5
+[   26.7314]   Serial: SLES-55605
+[   26.7314]   Version: 1.00
+[   26.7314]   CRC: C65A3066
+[   26.7316] Applying settings...
+[   26.7861] Reopening memory cards...
+[   26.7921] McdSlot 0 [File]: Mcd001.ps2 [8 MB, Formatted]
+[   26.7970] McdSlot 1 [File]: Mcd002.ps2 [8 MB, UNFORMATTED]
+[   26.7981] HLE Host: Set 'host:' root path to: C:\Users\KGCAS\Downloads\Naruto Ultimate Ninja 5 3D Version [NTSC]\Naruto Ultimate Ninja 5 3D Version [NTSC]
+[   26.7981] 
+[   26.7984] EE/iR5900 Recompiler Reset
+[   27.1065] Opening GS...
+[   27.2025] D3D11 feature level for autodetection: c000
+[   27.5851] Surface refresh rate: 60 hz
+[   27.7148] No GPU requested, using first (AMD Radeon(TM) Graphics)
+[   27.7475] VK_EXT_provoking_vertex is supported
+[   27.7475] VK_EXT_memory_budget is supported
+[   27.7476] VK_EXT_calibrated_timestamps is supported
+[   27.7476] VK_EXT_rasterization_order_attachment_access is NOT supported
+[   27.7476] VK_EXT_swapchain_maintenance1 is NOT supported
+[   27.7476] VK_EXT_full_screen_exclusive is supported
+[   27.7476] VK_KHR_driver_properties is supported
+[   27.7476] VK_EXT_attachment_feedback_loop_layout is supported
+[   27.7645] Read 436 entries from 'C:\Users\KGCAS\OneDrive\Documents\PCSX2\cache\vulkan_shaders.idx'
+[   28.1072] Vulkan Graphics Driver Info:
+[   28.1073] Driver 2.0.302
+[   28.1073] Vulkan 1.3.280
+[   28.1073] Conformance Version 1.3.5.2
+[   28.1073] 24.10.20 (AMD proprietary shader compiler)
+[   28.1073] AMD proprietary driver
+[   28.1073] AMD Radeon(TM) Graphics
+[   28.1105] Opening SPU2...
+[   28.1122] Creating Cubeb audio stream, sample rate = 48000, expansion = Disabled, buffer = 50, latency = 20, stretching enabled, driver = , device = 
+[   29.2222] Initializing Pad...
+[   29.2222] Initializing SIO2...
+[   29.2222] Initializing SIO0...
+[   29.2222] Opening DEV9...
+[   29.2282] Opening USB...
+[   29.2282] Opening FW...
+[   29.2449] VM subsystems initialized in 2552.68 ms
+[   29.2932] EE/iR5900 Recompiler Reset
+[   29.3359] MTVU speedhack is enabled, saved states may not be stable
+[   29.3409] ELF changed, active CRC C65A3066 (cdrom0:\SLES_556.05;1)
+[   29.3422] Applying core settings...
+[   29.3426] GameDB: Changing VU0 clamp mode [mode=3]
+[   29.3426] GameDB: Changing VU1 clamp mode [mode=3]
+[   29.3426] GameDB: Enabled Gamefix: SoftwareRendererFMV
+[   29.3426] GameDB: Enabled GS Hardware Fix: halfPixelOffset to [mode=2]
+[   29.3427] GameDB: Enabled GS Hardware Fix: nativeScaling to [mode=2]
+[   29.3426] Updating CPU configuration...
+[   29.3426] EE/iR5900 Recompiler Reset
+[   29.4551]   Loading SPU2
+[   29.4653]   Loading GS
+[   29.5897] UpdateVSyncRate: Mode Changed to PAL.
+[   29.6163] Reopening GS with existing device
+[   29.6220] Processor count: 4 cores, 8 processors, 1 clusters
+[   29.6221] Ordered processor list: 0, 2, 4, 6
+[   30.1085] Surface refresh rate: 60 hz
+[   83.1330] Reopening GS with existing device
+[ 1064.8900] (VMManager) Pausing...
+[ 1065.3712] (VMManager) Resuming...
+[ 1560.9543] BIOS Found: USA     v01.60(07/02/2002)  Console 20020207-164243
+[ 1561.0123] (VMManager) Pausing...
+[ 1565.9395] OSD [SaveStateSlot1]: Saving state to slot 1...
+[ 1565.9765] MTVU speedhack is enabled, saved states may not be stable
+[ 1565.9949]   Saving SPU2
+[ 1566.0063]   Saving GS
+[ 1566.0626] Creating save state backup C:\Users\KGCAS\OneDrive\Documents\PCSX2\sstates\SLES-55605 (C65A3066).01.p2s.backup...
+[ 1566.0687] (VMManager) Resuming...
+[ 1566.5245] OSD [SaveStateSlot1]: State saved to slot 1.
+[ 1584.8288] (VMManager) Pausing...
+[ 1595.1337] EE/iR5900 Recompiler Reset
+[ 1595.2167] MTVU speedhack is enabled, saved states may not be stable
+[ 1595.2919]   Loading SPU2
+[ 1595.3024]   Loading GS
+[ 1595.3386] UpdateVSyncRate: Mode Changed to PAL.
+[ 1595.3391] (VMManager) Resuming...
+[ 1595.8818] Reopening GS with existing device
+[ 1598.1226] Reopening GS with existing device
+[ 1632.5792] (VMManager) Pausing...
+[ 1632.6279] Surface refresh rate: 60 hz
+[ 1635.0343] Surface refresh rate: 60 hz
+[ 1635.0764] (VMManager) Resuming...
+[ 1645.7966] (VMManager) Pausing...
+[ 1645.8723] Surface refresh rate: 60 hz
+[ 1654.8750] Add 1597 seconds play time to SLES-55605 -> now 4178
+[ 1655.7844] Writing 6855488 bytes to 'C:\Users\KGCAS\OneDrive\Documents\PCSX2\cache\vulkan_pipelines.bin'
+[ 1655.9269] Releasing host memory for virtual systems...

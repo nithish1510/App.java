@@ -1,0 +1,2 @@
+Introduction:
+Review of object-oriented concepts -History of Java-Java busy words - JVM architecture Data types-Variables - Scope and lifetime of Variable- arrays-operators - control Statements- type conversion and Casting - Simple Java program-constructors-methods - Static Block-Static Data -Static method. String and String Buffer classes

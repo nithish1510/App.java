@@ -1,0 +1,170 @@
+[2026-03-11 10:27:50.263] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-03-11 10:27:50.352] [DISPLAY] [Main ] [dx12] Retrieving D3D12 graphics info
+[2026-03-11 10:27:50.776] [DISPLAY] [Main ] [launcher] Opening log file.
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] Command line: "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -skipPatcherCheck -steamAppId=271590 -steamLocation "D:\SteamLibrary\steamapps\common\Grand Theft Auto V" @args.txt
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] P4 Version: 
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] RGL Branch: release_05
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] Version:    1.0.105.2733
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] Session ID: f95f6c01-db1a-11d4-81bc-ac03f9576350
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] Name Hash:  14B58621
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo] Parameters:
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     C:\Program Files\Rockstar Games\Launcher\Launcher.exe
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     -skipPatcherCheck
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     -steamAppId=271590
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     -steamLocation
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startupinfo]     @args.txt
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startup] Initial Working Directory: D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:27:50.796] [DISPLAY] [Main ] [startup] Working directory: C:\Program Files\Rockstar Games\Launcher
+[2026-03-11 10:27:50.807] [DISPLAY] [Main ] [packfile] Initialize 'Launcher.rpf' - succeeded
+[2026-03-11 10:27:50.808] [DISPLAY] [Main ] [localisation] Language updated to: 0
+[2026-03-11 10:27:50.877] [DISPLAY] [Main ] [external] Creating Steam min mode launch
+[2026-03-11 10:27:50.901] [DISPLAY] [Main ] [external] Steam App Id: 271590
+[2026-03-11 10:27:50.901] [DISPLAY] [Main ] [external] Steam Location: D:\SteamLibrary\steamapps\common\Grand Theft Auto V
+[2026-03-11 10:27:50.909] [DISPLAY] [Main ] [metadatamanager] Read external Steam metadata: gta5
+[2026-03-11 10:27:50.909] [DISPLAY] [Main ] [external] App: gta5
+[2026-03-11 10:27:50.931] [DISPLAY] [Main ] [environment] SetEnvironment: prod
+[2026-03-11 10:27:50.933] [DISPLAY] [Main ] [subsystem] Init phase 1
+[2026-03-11 10:27:50.933] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Launcher\RockstarService.exe
+[2026-03-11 10:27:50.941] [DISPLAY] [Main ] [svc] Service version: 1.0.105.2733 (1.0.105.2733)
+[2026-03-11 10:27:50.942] [DISPLAY] [Main ] [svc] Starting service (attempt 1 / 3)...
+[2026-03-11 10:27:50.961] [DISPLAY] [Main ] [titlestorage] Installed titles:
+[2026-03-11 10:27:50.961] [DISPLAY] [Main ] [titlestorage]  Title                             Progress               Version              Location                                                    
+[2026-03-11 10:27:50.976] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-03-11 10:27:50.994] [DISPLAY] [Main ] [subsystem] Initializing group 0...
+[2026-03-11 10:27:50.994] [DISPLAY] [Main ] [subsystem] Init phase 2
+[2026-03-11 10:27:50.994] [DISPLAY] [Main ] [subsystem] Starting systems...
+[2026-03-11 10:27:51.151] [DISPLAY] [Main ] [minmode] Overriding language from external game launch: en-US
+[2026-03-11 10:27:51.151] [DISPLAY] [Main ] [localisation] Language updated to: 0
+[2026-03-11 10:27:51.151] [DISPLAY] [Main ] [subsystem] Starting diag...
+[2026-03-11 10:27:51.151] [DISPLAY] [Main ] [fileutils] Checking local versions...
+[2026-03-11 10:27:51.151] [DISPLAY] [Main ] [fileutils] Checking version: C:\Program Files\Rockstar Games\Social Club\socialclub.dll
+[2026-03-11 10:27:51.163] [DISPLAY] [Main ] [fileutils] Checking RGL version...
+[2026-03-11 10:27:51.163] [DISPLAY] [Main ] [fileutils] Version: 2.4.0.146 | 1.0.105.2733 | FFP
+[2026-03-11 10:27:51.163] [DISPLAY] [Main ] [subsystem] Starting net...
+[2026-03-11 10:27:51.227] [DISPLAY] [Main ] [subsystem] Assigning pools...
+[2026-03-11 10:27:51.227] [DISPLAY] [Main ] [subsystem] Initializing engine...
+[2026-03-11 10:27:51.227] [DISPLAY] [Main ] [subsystem] Initializing group 1...
+[2026-03-11 10:27:51.264] [DISPLAY] [Workr] [selfupdate] Up-to-date.
+[2026-03-11 10:27:51.383] [DISPLAY] [bgsvc] [svc] Received response from service.
+[2026-03-11 10:27:51.878] [DISPLAY] [Main ] [systemtray] System tray: enabled
+[2026-03-11 10:27:51.905] [DISPLAY] [Main ] [launcher] Passed check: majorVersion(10.0.26200) >= 10
+[2026-03-11 10:27:52.100] [DISPLAY] [Workr] [marketing_promo] No promotion manifest in memory, refreshing from cloud.
+[2026-03-11 10:27:52.100] [DISPLAY] [Workr] [marketing_promo] Requesting new manifest
+[2026-03-11 10:27:52.100] [DISPLAY] [Workr] [titlemanager] Downloading title list...
+[2026-03-11 10:27:52.100] [DISPLAY] [Workr] [titlemanager] Downloading default title list (SCS)...
+[2026-03-11 10:27:52.100] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken='
+[2026-03-11 10:27:52.102] [ ERROR ] [Workr] [idownloader] Download error for https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=
+[2026-03-11 10:27:52.102] [ ERROR ] [Workr] [idownloader] Error: The Rockstar update service is unavailable (code 234). If you continue to have problems playing the game, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:52.102] [ ERROR ] [Workr] [idownloader] Error code: 234 Result 400
+[2026-03-11 10:27:52.102] [ ERROR ] [Workr] [idownloader] Http info: abort:5, commit:1, http:400, alloc:0, recv:7, send:10, tcpe:0, tcpr:0)
+[2026-03-11 10:27:52.102] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=' (status: 4/400)
+[2026-03-11 10:27:52.102] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken='
+[2026-03-11 10:27:52.103] [ ERROR ] [Workr] [idownloader] Download error for https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=
+[2026-03-11 10:27:52.103] [ ERROR ] [Workr] [idownloader] Error: The Rockstar update service is unavailable (code 234). If you continue to have problems playing the game, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:52.103] [ ERROR ] [Workr] [idownloader] Error code: 234 Result 400
+[2026-03-11 10:27:52.103] [ ERROR ] [Workr] [idownloader] Http info: abort:5, commit:1, http:400, alloc:0, recv:7, send:10, tcpe:0, tcpr:0)
+[2026-03-11 10:27:52.103] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=' (status: 4/400)
+[2026-03-11 10:27:52.103] [DISPLAY] [Workr] [idownloader] Starting download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken='
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [idownloader] Download error for https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [idownloader] Error: The Rockstar update service is unavailable (code 234). If you continue to have problems playing the game, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [idownloader] Error code: 234 Result 400
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [idownloader] Http info: abort:5, commit:1, http:400, alloc:0, recv:7, send:10, tcpe:0, tcpr:0)
+[2026-03-11 10:27:52.104] [DISPLAY] [Workr] [idownloader] Completed download of 'https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=' (status: 4/400)
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] ************************************************************************
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] * Setting error condition
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] * Category:  2   (ERROR_CATEGORY_DOWNLOADER)
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] * Code:      224 (DOWNLOADER_ERR_DOWNLOAD_XML_FAILED)
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] * Extra:     https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] * Localised: The Rockstar update service is unavailable (code 224). If you continue to have problems playing the game, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [error] ************************************************************************
+[2026-03-11 10:27:52.104] [ ERROR ] [Workr] [xml] Unable to download XML from https://rgl-prod.ros.rockstargames.com/launcher/11/LauncherServices/App.asmx/GetDefaultApps?accessToken=!
+[2026-03-11 10:27:52.104] [WARNING] [Workr] [launcher] Unable to download default title list; can't check for updates.
+[2026-03-11 10:27:52.104] [DISPLAY] [Workr] [launcher] Completed Pre-initialization tasks
+[2026-03-11 10:27:52.120] [DISPLAY] [http1] [idownloader] Starting download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml'
+[2026-03-11 10:27:52.121] [DISPLAY] [Main ] [subsystem] Init phase 3
+[2026-03-11 10:27:52.121] [DISPLAY] [Main ] [subsystem] RGL Offline Assets path: C:\Program Files\Rockstar Games\Launcher\offline.pak
+[2026-03-11 10:27:52.121] [DISPLAY] [Main ] [subsystem] Intializing connection manager.
+[2026-03-11 10:27:52.122] [ ERROR ] [http1] [idownloader] Download error for https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml
+[2026-03-11 10:27:52.122] [ ERROR ] [http1] [idownloader] Error: The Rockstar update service is unavailable (code 234). If you continue to have problems playing the game, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:52.122] [ ERROR ] [http1] [idownloader] Error code: 234 Result 400
+[2026-03-11 10:27:52.122] [ ERROR ] [http1] [idownloader] Http info: abort:5, commit:1, http:400, alloc:0, recv:7, send:10, tcpe:0, tcpr:0)
+[2026-03-11 10:27:52.122] [DISPLAY] [http1] [idownloader] Completed download of 'https://gamedownloads-rockstargames-com.akamaized.net/public/launcher_online_config.xml' (status: 4/400)
+[2026-03-11 10:27:52.122] [DISPLAY] [Main ] [subsystem] Initializing RAGE networking.
+[2026-03-11 10:27:52.588] [DISPLAY] [Main ] [subsystem] Initializing group 2...
+[2026-03-11 10:27:53.114] [DISPLAY] [Main ] [ui_window_controller] UiWindowController::SetState: Invalid -> WaitForBrowser
+[2026-03-11 10:27:53.116] [DISPLAY] [Main ] [launcher] Social club UI in fail state... requesting shutdown.
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] ************************************************************************
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] * Setting error condition
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] * Category:  3   (ERROR_CATEGORY_SOCIAL_CLUB)
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] * Code:      17  (SC_INIT_ERR_WEBSITE_FAILED_LOAD)
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] * Extra:     
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] * Localised: The Rockstar Games Launcher timed out loading both its online and offline content. Please check your connection and try again later. If you continue to have problems, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:53.116] [ ERROR ] [Main ] [error] ************************************************************************
+[2026-03-11 10:27:53.121] [ ERROR ] [Main ] [launcher] Displaying error message: The Rockstar Games Launcher timed out loading both its online and offline content. Please check your connection and try again later. If you continue to have problems, please contact Rockstar Games Customer Support at https://support.rockstargames.com.
+[2026-03-11 10:27:53.151] [ ERROR ] [Main ] [ui_mainwindow] Browser terminated and could not recover. Shutting down...
+[2026-03-11 10:27:53.345] [DISPLAY] [Workr] [dx12] Retrieving D3D12 graphics info
+[2026-03-11 10:27:53.724] [DISPLAY] [Workr] [sysinfo] System Configuration: 
+ CPU Info:
+  ID: AMD64 Family 23 Model 160 Stepping 0
+  Name: AMD Ryzen 5 7520U with Radeon Graphics         
+  Clock Speed: 2.80 GHZ
+  Physical Cores: 4
+  Logical Cores: 8
+  SSE 4.1: enabled
+  SSE 4.2: enabled
+
+ Disk 0 (C:\)
+  Disk Type: NVMe
+  Bytes Free: 91416956928
+  Bytes Total: 268435451904
+
+ Disk 1 (D:\)
+  Disk Type: NVMe
+  Bytes Free: 103391051776
+  Bytes Total: 242596442112
+
+Memory Info:
+ 17179869184 B
+ 16 GB
+
+ GPU 0
+  Description: AMD Radeon(TM) Graphics
+  Capacity (Bytes): 510087168
+  Display Capacity: 0.5 GB
+[2026-03-11 10:27:53.728] [DISPLAY] [Workr] [fileutils] Could not enumerate files in folder 'C:\Users\KGCAS\AppData\Local\Rockstar Games\Launcher\IconCache', path not found.
+[2026-03-11 10:28:15.245] [DISPLAY] [Main ] [launcher] Shutdown requested! Forced: true
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] StartShutdown - Now in progress
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_REQUESTED -> SHUTDOWN_MAIN_WINDOW
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_MAIN_WINDOW -> SHUTDOWN_STARTUP_WINDOW
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_STARTUP_WINDOW -> SHUTDOWN_NOTIFICATION_MANAGER
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_NOTIFICATION_MANAGER -> SHUTDOWN_GAME_LAUNCHER
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_GAME_LAUNCHER -> SHUTDOWN_WINDOW_CONTROLLER
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_WINDOW_CONTROLLER -> SHUTDOWN_STOP_WORKER_THREADS
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_STOP_WORKER_THREADS -> SHUTDOWN_TITLES
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_TITLES -> SHUTDOWN_DISK
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_DISK -> SHUTDOWN_BACKGROUND_SERVICE
+[2026-03-11 10:28:15.304] [DISPLAY] [Main ] [launcher] SHUTDOWN_BACKGROUND_SERVICE -> SHUTDOWN_TELEMETRY
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_TELEMETRY -> SHUTDOWN_CACHED_REQUEST_MANAGER
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_CACHED_REQUEST_MANAGER -> SHUTDOWN_SETTINGS_MANAGER
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_SETTINGS_MANAGER -> SHUTDOWN_SDK
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_SDK -> SHUTDOWN_PRESENCE
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_PRESENCE -> SHUTDOWN_SUBSYSTEMS
+[2026-03-11 10:28:15.305] [DISPLAY] [Main ] [launcher] SHUTDOWN_SUBSYSTEMS -> SHUTDOWN_IN_PROGRESS
+[2026-03-11 10:28:15.342] [WARNING] [Main ] [launcher] 0 messagebox(es) not shown before shutdown
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] Telemetry flushed
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] Window destroyed
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] SDK ready for shutdown
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] Notifications cleared
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] No games running
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] Worker Threads shutdown
+[2026-03-11 10:28:15.342] [DISPLAY] [Main ] [launcher] Title state flushed
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] Disk state flushed
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] Cached Requests cleared
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] Settings saved
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] Presence signed out
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] All subsystems have shut down
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] SHUTDOWN_IN_PROGRESS -> SHUTDOWN_COMPLETE
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [app] Application quit requested (exit code: 0)
+[2026-03-11 10:28:15.352] [DISPLAY] [Main ] [launcher] SHUTDOWN_COMPLETE -> SHUTDOWN_EXITING
+[2026-03-11 10:28:15.384] [DISPLAY] [Main ] [svc] Stopping the background service.

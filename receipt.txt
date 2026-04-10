@@ -1,0 +1,18 @@
+
+==== RECEIPT ====
+Customer: nithish
+Date: Wed Mar 25 14:28:43 2026
+Chicken 65 x 2 = 320.00
+Subtotal: 320.00
+GST: 16.00
+Total: 336.00
+---------------------------
+
+==== RECEIPT ====
+Customer: nithish
+Date: Fri Mar 27 19:31:25 2026
+Chicken 65 x 2 = 320.00
+Subtotal: 320.00
+GST: 16.00
+Total: 336.00
+---------------------------
